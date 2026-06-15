@@ -54,9 +54,15 @@ streamlit run app.py
 
 screenshots of:
 
-* Home Page
-* Input Form
-* Prediction Result
+* Home Page:
+  <img width="1157" height="755" alt="image" src="https://github.com/user-attachments/assets/eefc1b22-cd92-482d-ac63-5d946a716af2" />
+
+* Input Form:
+  <img width="1137" height="727" alt="image" src="https://github.com/user-attachments/assets/af141554-b429-4191-996f-72f1f44df14c" />
+
+* Prediction Result:
+  <img width="1043" height="325" alt="image" src="https://github.com/user-attachments/assets/a3bb41db-3675-42a1-8753-ea1ffb5eef3f" />
+
 
 ## AI-Assisted Development
 
