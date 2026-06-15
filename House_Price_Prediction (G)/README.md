@@ -71,8 +71,17 @@ streamlit run app.py
 screenshots of:
 
 * Home Page
+  <img width="1756" height="507" alt="image" src="https://github.com/user-attachments/assets/fcb933e6-a037-4b10-be06-337e59b8c248" />
+
 * Prediction Section
+  <img width="1770" height="812" alt="image" src="https://github.com/user-attachments/assets/b31b1bd0-f7f9-48d1-a303-5804534392fc" />
+
 * Dataset Preview
+  
+<img width="1807" height="778" alt="image" src="https://github.com/user-attachments/assets/15b066b1-adaa-4c60-94ea-3b19bae43415" />
+
+About:
+<img width="1710" height="473" alt="image" src="https://github.com/user-attachments/assets/a973f1e0-8c27-4aa4-83c2-f7eb7882a870" />
 
 ## Model
 
