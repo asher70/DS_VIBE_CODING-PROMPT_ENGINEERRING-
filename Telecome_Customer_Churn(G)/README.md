@@ -81,12 +81,14 @@ Evaluation Metrics:
 
 screenshots of:
 
-* Dashboard
+* Dashboard and Dataset Metrics
+<img width="1782" height="407" alt="image" src="https://github.com/user-attachments/assets/464c15d6-9316-41d3-b4c9-d891edf4daa2" />
 
 
 * Prediction Results
+<img width="1818" height="512" alt="image" src="https://github.com/user-attachments/assets/84682cad-6e71-47bc-8c22-04d9a5e48402" />
 
-* Dataset Metrics
+
 
 
 ## AI-Assisted Development
