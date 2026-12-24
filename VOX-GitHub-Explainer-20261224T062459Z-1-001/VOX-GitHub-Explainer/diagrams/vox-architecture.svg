@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1014"/>
+      <stop offset="100%" stop-color="#131922"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#22D3EE"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#10B981"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#F59E0B"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="560" rx="20" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1118" height="558" rx="19" fill="none" stroke="#263040" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="40" y="48" fill="#22D3EE" font-size="24" font-weight="700">VOX – Offline TTS  v1.1.0</text>
+  <text x="40" y="72" fill="#94A3B8" font-size="14">100% On-Device Neural Speech Pipeline  •  Zero Cloud APIs  •  16 KB Page-Aligned</text>
+  <rect x="890" y="28" width="190" height="32" rx="16" fill="#0E2F26" stroke="#10B981" stroke-opacity="0.5"/>
+  <circle cx="912" cy="44" r="5" fill="#10B981"/>
+  <text x="926" y="49" fill="#10B981" font-size="12" font-weight="600">AIRPLANE MODE READY</text>
+
+  <!-- Step 1: Script Input -->
+  <rect x="40" y="130" width="185" height="120" rx="14" fill="#161D26" stroke="#2C3A4E" stroke-width="1.5"/>
+  <text x="60" y="160" fill="#22D3EE" font-size="11" font-weight="700">1. INPUT</text>
+  <text x="60" y="185" fill="#F1F5F9" font-size="15" font-weight="600">Script Editor</text>
+  <text x="60" y="207" fill="#94A3B8" font-size="12">• Long YT scripts</text>
+  <text x="60" y="225" fill="#94A3B8" font-size="12">• Room projects &amp; draft</text>
+  <text x="60" y="241" fill="#94A3B8" font-size="12">• Share plain-text intent</text>
+
+  <!-- Step 2: TextChunker -->
+  <rect x="270" y="130" width="185" height="120" rx="14" fill="#161D26" stroke="#2C3A4E" stroke-width="1.5"/>
+  <text x="290" y="160" fill="#22D3EE" font-size="11" font-weight="700">2. SPLIT</text>
+  <text x="290" y="185" fill="#F1F5F9" font-size="15" font-weight="600">TextChunker</text>
+  <text x="290" y="207" fill="#94A3B8" font-size="12">• Keeps sentence bounds</text>
+  <text x="290" y="225" fill="#94A3B8" font-size="12">• Dr. / 3.14 safe</text>
+  <text x="290" y="241" fill="#94A3B8" font-size="12">• Latin, Devanagari, CJK</text>
+
+  <!-- Step 3A: Sherpa-ONNX -->
+  <rect x="505" y="110" width="245" height="115" rx="14" fill="#102935" stroke="#22D3EE" stroke-width="1.8"/>
+  <text x="525" y="137" fill="#22D3EE" font-size="11" font-weight="700">3A. PRIMARY NEURAL ENGINE</text>
+  <text x="525" y="161" fill="#F1F5F9" font-size="15" font-weight="700">Sherpa-ONNX v1.13.8</text>
+  <text x="525" y="183" fill="#BAE6FD" font-size="12">Piper VITS ONNX + built-in espeak-ng</text>
+  <text x="525" y="202" fill="#94A3B8" font-size="11.5">Single-model RAM mutex • Lazy extract</text>
+
+  <!-- Step 3B: System TTS -->
+  <rect x="505" y="242" width="245" height="86" rx="14" fill="#261F10" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="525" y="268" fill="#F59E0B" font-size="11" font-weight="700">3B. SYSTEM FALLBACK</text>
+  <text x="525" y="291" fill="#F1F5F9" font-size="14" font-weight="600">Android TextToSpeech API</text>
+  <text x="525" y="311" fill="#CBD5E1" font-size="11.5">Offline device voices only (e.g. en-IN)</text>
+
+  <!-- Step 4: Audio Pipeline -->
+  <rect x="800" y="110" width="280" height="150" rx="14" fill="#161D26" stroke="#2C3A4E" stroke-width="1.5"/>
+  <text x="820" y="138" fill="#22D3EE" font-size="11" font-weight="700">4. AUDIO DSP &amp; ENCODE</text>
+  <text x="820" y="163" fill="#F1F5F9" font-size="15" font-weight="600">WavCodec + PitchShifter</text>
+  <text x="820" y="185" fill="#94A3B8" font-size="12">• Stitches chunks + 180 ms pause</text>
+  <text x="820" y="204" fill="#94A3B8" font-size="12">• Hann overlap-add pitch shift</text>
+  <text x="820" y="226" fill="#38BDF8" font-size="13" font-weight="600">Mp3Encoder (jump3r / LAME)</text>
+  <text x="820" y="244" fill="#94A3B8" font-size="11.5">Pure Java 128 kbps • No NDK needed</text>
+
+  <!-- Step 5: Playback & Storage -->
+  <rect x="800" y="295" width="280" height="115" rx="14" fill="#0E2F26" stroke="#10B981" stroke-width="1.5"/>
+  <text x="820" y="322" fill="#10B981" font-size="11" font-weight="700">5. PLAYBACK &amp; EXPORT</text>
+  <text x="820" y="346" fill="#F1F5F9" font-size="15" font-weight="600">Media3 ExoPlayer + Library</text>
+  <text x="820" y="368" fill="#CBD5E1" font-size="12">• Play / Pause / Replay / Seek</text>
+  <text x="820" y="387" fill="#CBD5E1" font-size="12">• MediaStore (Music/VOX) &amp; Share</text>
+
+  <!-- Bottom Row: Offline Voice Model Management -->
+  <rect x="40" y="375" width="710" height="140" rx="16" fill="#141B24" stroke="#2C3A4E" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="64" y="405" fill="#94A3B8" font-size="11" font-weight="700">LOCAL MODEL STORAGE &amp; OPTIONAL DOWNLOADER (WORKMANAGER — USER-TRIGGERED ONLY)</text>
+
+  <rect x="64" y="422" width="210" height="74" rx="10" fill="#0E2F26" stroke="#10B981" stroke-opacity="0.7"/>
+  <text x="80" y="447" fill="#10B981" font-size="12" font-weight="700">16 Bundled Voices</text>
+  <text x="80" y="466" fill="#E2E8F0" font-size="11.5">14 languages in APK</text>
+  <text x="80" y="483" fill="#94A3B8" font-size="11">Default: Joe (CC0, 22 kHz)</text>
+
+  <rect x="292" y="422" width="215" height="74" rx="10" fill="#162742" stroke="#60A5FA" stroke-opacity="0.7"/>
+  <text x="308" y="447" fill="#60A5FA" font-size="12" font-weight="700">35 Downloadable Voices</text>
+  <text x="308" y="466" fill="#E2E8F0" font-size="11.5">HTTP Range pause/resume</text>
+  <text x="308" y="483" fill="#94A3B8" font-size="11">SHA-256 + .tar.bz2 extract</text>
+
+  <rect x="525" y="422" width="205" height="74" rx="10" fill="#2A1D3D" stroke="#A78BFA" stroke-opacity="0.7"/>
+  <text x="541" y="447" fill="#C4B5FD" font-size="12" font-weight="700">HF Indic Auto-Patcher</text>
+  <text x="541" y="466" fill="#E2E8F0" font-size="11.5">OnnxMetadataWriter.kt</text>
+  <text x="541" y="483" fill="#94A3B8" font-size="11">TE, TA, KN, BN, MR, GU</text>
+
+  <!-- Arrows -->
+  <line x1="225" y1="190" x2="266" y2="190" stroke="#22D3EE" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M455,180 L500,168" fill="none" stroke="#22D3EE" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M455,205 L500,278" fill="none" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arrowAmber)"/>
+  <path d="M750,168 L795,168" fill="none" stroke="#22D3EE" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M750,285 L795,215" fill="none" stroke="#F59E0B" stroke-width="1.8" marker-end="url(#arrowAmber)"/>
+  <line x1="940" y1="260" x2="940" y2="290" stroke="#10B981" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <line x1="628" y1="375" x2="628" y2="334" stroke="#10B981" stroke-width="1.6" stroke-dasharray="4,4"/>
+  <path d="M628,375 C628,340 490,340 490,175 L501,175" fill="none" stroke="#10B981" stroke-width="1.6" stroke-dasharray="4,4" marker-end="url(#arrowGreen)"/>
+
+  <!-- Footer -->
+  <text x="40" y="542" fill="#64748B" font-size="11.5">Shared espeak-ng-data (8.6 MB compressed)  •  Room DB (Projects, Audio History, Installed Models, Drafts)  •  License Badges: YT Safe / Credit Needed / Non-Commercial</text>
+</svg>
