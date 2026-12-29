@@ -57,10 +57,10 @@ New projects may appear whenever curiosity strikes, a bug annoys me enough, or I
 
 ⭐ Star the repo if something here made you smile, learn or compile.
 
-Asher C Alexander(written by ai actually )
+
 
 
 
 Commit your code to Git, too. 😄
 
-**Made by Asher C Alexander**
+**Made by Asher C Alexander(written by ai actually )**
