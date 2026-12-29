@@ -141,7 +141,7 @@ TheWordJourney/
 ├── PRIVACY.md
 └── README.md
 ```
-
+to download apk go to phone and install apk:https://drive.google.com/file/d/1ogWNOS68PHjt_6pq7MFgZnm9ol0iRCuw/view?usp=sharing
 ---
 
 ## Known Limitations
