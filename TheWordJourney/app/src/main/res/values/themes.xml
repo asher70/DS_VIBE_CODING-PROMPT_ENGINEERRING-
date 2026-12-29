@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TheWordJourney" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#1E4332</item>
+        <item name="android:navigationBarColor">#FDFBF6</item>
+    </style>
+</resources>

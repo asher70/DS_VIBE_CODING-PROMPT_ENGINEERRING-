@@ -1,0 +1,27 @@
+King James Version (KJV) — Source, License & Attribution
+=========================================================
+
+Translation:
+  The Holy Bible, King James Version (Authorized Version, 1769 Oxford Standard Text)
+
+Coverage:
+  - 66 canonical books (39 Old Testament, 27 New Testament)
+  - 1,189 chapters (929 Old Testament, 260 New Testament)
+  - 31,102 verses
+
+Structured Dataset Source:
+  thiagobodruk/bible (file: json/en_kjv.json)
+  Repository: https://github.com/thiagobodruk/bible
+  Repository tooling license: MIT License (Copyright (c) 2024 Thiago Bodruk)
+
+Scripture Text Rights & Public Domain Notice:
+  The King James Version (KJV) text is in the public domain worldwide
+  (including the United States and India). Note that within the United Kingdom,
+  rights in the Authorized Version are vested in the Crown under letters patent
+  administered by Cambridge University Press; redistribution or commercial
+  distribution inside the UK must comply with Crown Copyright terms.
+
+Offline Bundling:
+  The complete KJV text is stored locally inside this application as a
+  pre-packaged SQLite database asset (assets/database/word_journey_seed.db).
+  No internet connection or external Bible API is used.

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">The Word Journey</string>
+    <string name="reminder_channel_name">Daily Reading Reminders</string>
+    <string name="reminder_channel_desc">Optional offline reminders for your Bible reading habit and backups.</string>
+</resources>

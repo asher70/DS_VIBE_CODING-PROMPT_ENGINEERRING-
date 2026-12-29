@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1040" viewBox="0 0 1680 1040">
+  <defs>
+    <style>
+      .serif { font-family: Georgia, "Times New Roman", serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+    <linearGradient id="hdr3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E4332"/>
+      <stop offset="100%" stop-color="#132D21"/>
+    </linearGradient>
+    <marker id="fk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7D8C84"/>
+    </marker>
+    <filter id="cardSh" x="-2%" y="-4%" width="104%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1E4332" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+
+  <rect width="1680" height="1040" fill="#F7F3EA"/>
+
+  <!-- Header -->
+  <rect x="36" y="28" width="1608" height="94" rx="18" fill="url(#hdr3)"/>
+  <text x="68" y="68" class="serif" font-size="30" font-weight="700" fill="#FBF8F1" letter-spacing="0.8">Normalized Room SQLite Schema — 16 Entities (word_journey.db v1)</text>
+  <text x="68" y="96" class="sans" font-size="13.5" fill="#D5E4DA">PRAGMA foreign_keys = ON  •  No destructive migrations  •  Single authoritative chapter completion  •  Pre-packaged KJV seed</text>
+
+  <!-- Group 1: Canonical Bible Data -->
+  <rect x="36" y="148" width="490" height="404" rx="14" fill="#EFF5F1" stroke="#BCD1C4" stroke-width="1.4"/>
+  <text x="58" y="176" class="sans" font-size="12" font-weight="700" fill="#1E4332" letter-spacing="1.2">CANONICAL KJV BIBLE  (66 / 1,189 / 31,102)</text>
+
+  <g transform="translate(58,194)" filter="url(#cardSh)">
+    <rect width="446" height="92" rx="10" fill="#FDFBF6" stroke="#1E4332" stroke-width="1.4"/>
+    <rect width="446" height="28" rx="10" fill="#1E4332"/>
+    <rect y="18" width="446" height="10" fill="#1E4332"/>
+    <text x="14" y="19" class="mono" font-size="13" font-weight="700" fill="#FBF8F1">bible_books  (66 rows)</text>
+    <text x="14" y="48" class="mono" font-size="11.5" fill="#1C2420">PK  id (1..66)  •  UQ canonicalCode (GEN..REV)</text>
+    <text x="14" y="66" class="mono" font-size="11.5" fill="#53625A">name  •  testament (OT/NT)  •  chapterCount</text>
+    <text x="14" y="82" class="mono" font-size="11.5" fill="#53625A">bookOrder  •  abbreviation</text>
+  </g>
+
+  <line x1="281" y1="286" x2="281" y2="314" stroke="#7D8C84" stroke-width="1.8" marker-end="url(#fk)"/>
+
+  <g transform="translate(58,318)" filter="url(#cardSh)">
+    <rect width="446" height="92" rx="10" fill="#FDFBF6" stroke="#1E4332" stroke-width="1.4"/>
+    <rect width="446" height="28" rx="10" fill="#1E4332"/>
+    <rect y="18" width="446" height="10" fill="#1E4332"/>
+    <text x="14" y="19" class="mono" font-size="13" font-weight="700" fill="#FBF8F1">bible_chapters  (929 OT + 260 NT = 1,189)</text>
+    <text x="14" y="48" class="mono" font-size="11.5" fill="#1C2420">PK  canonicalId (e.g. JER-035)</text>
+    <text x="14" y="66" class="mono" font-size="11.5" fill="#53625A">FK  bookId → bible_books.id  (RESTRICT)</text>
+    <text x="14" y="82" class="mono" font-size="11.5" fill="#53625A">UQ (bookId, chapterNumber) • testament • verseCount</text>
+  </g>
+
+  <line x1="281" y1="410" x2="281" y2="438" stroke="#7D8C84" stroke-width="1.8" marker-end="url(#fk)"/>
+
+  <g transform="translate(58,442)" filter="url(#cardSh)">
+    <rect width="446" height="92" rx="10" fill="#FDFBF6" stroke="#1E4332" stroke-width="1.4"/>
+    <rect width="446" height="28" rx="10" fill="#1E4332"/>
+    <rect y="18" width="446" height="10" fill="#1E4332"/>
+    <text x="14" y="19" class="mono" font-size="13" font-weight="700" fill="#FBF8F1">bible_verses  (31,102 KJV rows)</text>
+    <text x="14" y="48" class="mono" font-size="11.5" fill="#1C2420">PK  id (bookId*1e6 + ch*1e3 + verse)</text>
+    <text x="14" y="66" class="mono" font-size="11.5" fill="#53625A">FK  chapterCanonicalId → bible_chapters • bookId</text>
+    <text x="14" y="82" class="mono" font-size="11.5" fill="#53625A">UQ (chapterCanonicalId, verseNumber) • text</text>
+  </g>
+
+  <!-- Group 2: Reading Plans & Versioning -->
+  <rect x="556" y="148" width="536" height="476" rx="14" fill="#F7EFE0" stroke="#DFCAA0" stroke-width="1.4"/>
+  <text x="578" y="176" class="sans" font-size="12" font-weight="700" fill="#7A5A1A" letter-spacing="1.2">READING PLAN &amp; NON-DESTRUCTIVE VERSIONING</text>
+
+  <g transform="translate(578,194)" filter="url(#cardSh)">
+    <rect width="492" height="78" rx="10" fill="#FDFBF6" stroke="#B68D40" stroke-width="1.4"/>
+    <rect width="492" height="26" rx="10" fill="#B68D40"/>
+    <rect y="16" width="492" height="10" fill="#B68D40"/>
+    <text x="14" y="18" class="mono" font-size="13" font-weight="700" fill="#1F180A">reading_plans</text>
+    <text x="14" y="46" class="mono" font-size="11.5" fill="#1C2420">PK  id (UUID)  •  name  •  sourceFormat</text>
+    <text x="14" y="64" class="mono" font-size="11.5" fill="#53625A">sourceFileName • isActive • createdAt • updatedAt</text>
+  </g>
+
+  <line x1="824" y1="272" x2="824" y2="296" stroke="#7D8C84" stroke-width="1.8" marker-end="url(#fk)"/>
+  <text x="836" y="289" class="sans" font-size="10.5" fill="#7A5A1A">1 : N (CASCADE, @Update avoids wipe)</text>
+
+  <g transform="translate(578,300)" filter="url(#cardSh)">
+    <rect width="492" height="86" rx="10" fill="#FDFBF6" stroke="#B68D40" stroke-width="1.4"/>
+    <rect width="492" height="26" rx="10" fill="#B68D40"/>
+    <rect y="16" width="492" height="10" fill="#B68D40"/>
+    <text x="14" y="18" class="mono" font-size="13" font-weight="700" fill="#1F180A">reading_plan_versions</text>
+    <text x="14" y="46" class="mono" font-size="11.5" fill="#1C2420">PK  id (UUID)  •  FK planId → reading_plans</text>
+    <text x="14" y="63" class="mono" font-size="11.5" fill="#53625A">UQ (planId, versionNumber) • sourceSha256</text>
+    <text x="14" y="79" class="mono" font-size="11.5" fill="#53625A">isCurrent • assignmentCount • rawSnapshotText</text>
+  </g>
+
+  <line x1="824" y1="386" x2="824" y2="410" stroke="#7D8C84" stroke-width="1.8" marker-end="url(#fk)"/>
+
+  <g transform="translate(578,414)" filter="url(#cardSh)">
+    <rect width="492" height="88" rx="10" fill="#FDFBF6" stroke="#B68D40" stroke-width="1.4"/>
+    <rect width="492" height="26" rx="10" fill="#B68D40"/>
+    <rect y="16" width="492" height="10" fill="#B68D40"/>
+    <text x="14" y="18" class="mono" font-size="13" font-weight="700" fill="#1F180A">reading_assignments</text>
+    <text x="14" y="46" class="mono" font-size="11.5" fill="#1C2420">PK  id (UUID)  •  FK planVersionId  •  UQ readingNumber</text>
+    <text x="14" y="63" class="mono" font-size="11.5" fill="#53625A">dateLabel • isoDate • displayReferences • milestoneNote</text>
+    <text x="14" y="79" class="mono" font-size="11.5" fill="#53625A">detectedStatus • detectedIndicator • confirmedCompleted</text>
+  </g>
+
+  <line x1="824" y1="502" x2="824" y2="526" stroke="#7D8C84" stroke-width="1.8" marker-end="url(#fk)"/>
+
+  <g transform="translate(578,530)" filter="url(#cardSh)">
+    <rect width="492" height="78" rx="10" fill="#FDFBF6" stroke="#B68D40" stroke-width="1.4"/>
+    <rect width="492" height="26" rx="10" fill="#B68D40"/>
+    <rect y="16" width="492" height="10" fill="#B68D40"/>
+    <text x="14" y="18" class="mono" font-size="13" font-weight="700" fill="#1F180A">reading_reference_segments  (No Gap Inference)</text>
+    <text x="14" y="46" class="mono" font-size="11.5" fill="#1C2420">PK  id • FK assignmentId • FK bookId • FK chapterCanonicalId</text>
+    <text x="14" y="64" class="mono" font-size="11.5" fill="#53625A">segmentOrder • startChapter..endChapter • startVerse..endVerse</text>
+  </g>
+
+  <!-- Group 3: Completion & Partial Separation -->
+  <rect x="1122" y="148" width="522" height="296" rx="14" fill="#EAF2EC" stroke="#A6C7B2" stroke-width="1.4"/>
+  <text x="1144" y="176" class="sans" font-size="12" font-weight="700" fill="#1E4332" letter-spacing="1.2">CHAPTER COMPLETION (SEPARATE FROM PLAN)</text>
+
+  <g transform="translate(1144,194)" filter="url(#cardSh)">
+    <rect width="478" height="110" rx="10" fill="#FDFBF6" stroke="#2E6F4E" stroke-width="1.6"/>
+    <rect width="478" height="28" rx="10" fill="#2E6F4E"/>
+    <rect y="18" width="478" height="10" fill="#2E6F4E"/>
+    <text x="14" y="19" class="mono" font-size="13" font-weight="700" fill="#FFFFFF">completed_chapters  ★ AUTHORITATIVE</text>
+    <text x="14" y="48" class="mono" font-size="11.5" fill="#1C2420">PK  chapterCanonicalId (FK → bible_chapters)</text>
+    <text x="14" y="66" class="mono" font-size="11.5" fill="#53625A">FK  bookId • UQ (bookId, chapterNumber) • testament</text>
+    <text x="14" y="84" class="mono" font-size="11.5" fill="#53625A">firstCompletedDate (nullable) • source • timesRead</text>
+    <text x="14" y="100" class="sans" font-size="10.5" font-weight="700" fill="#2E6F4E">Prevents duplicate counting on re-reads</text>
+  </g>
+
+  <g transform="translate(1144,320)" filter="url(#cardSh)">
+    <rect width="478" height="108" rx="10" fill="#FDFBF6" stroke="#C89428" stroke-width="1.6"/>
+    <rect width="478" height="28" rx="10" fill="#C89428"/>
+    <rect y="18" width="478" height="10" fill="#C89428"/>
+    <text x="14" y="19" class="mono" font-size="13" font-weight="700" fill="#1F180A">partial_verse_progress  (EXCLUDED FROM %)</text>
+    <text x="14" y="48" class="mono" font-size="11.5" fill="#1C2420">PK  id (UUID)  •  FK chapterCanonicalId • FK bookId</text>
+    <text x="14" y="66" class="mono" font-size="11.5" fill="#53625A">startVerse .. endVerse  •  recordedDate</text>
+    <text x="14" y="84" class="mono" font-size="11.5" fill="#53625A">FK  sessionId → reading_sessions (SET_NULL)</text>
+    <text x="14" y="100" class="sans" font-size="10.5" font-weight="700" fill="#9E7116">Never marks an entire chapter complete</text>
+  </g>
+
+  <!-- Group 4: Sessions & Consistency -->
+  <rect x="1122" y="468" width="522" height="248" rx="14" fill="#E9F0F4" stroke="#B8CCD8" stroke-width="1.4"/>
+  <text x="1144" y="496" class="sans" font-size="12" font-weight="700" fill="#20445C" letter-spacing="1.2">HISTORY &amp; CONSISTENCY (REAL SESSIONS ONLY)</text>
+
+  <g transform="translate(1144,514)" filter="url(#cardSh)">
+    <rect width="478" height="90" rx="10" fill="#FDFBF6" stroke="#3D6E8F" stroke-width="1.4"/>
+    <rect width="478" height="26" rx="10" fill="#3D6E8F"/>
+    <rect y="16" width="478" height="10" fill="#3D6E8F"/>
+    <text x="14" y="18" class="mono" font-size="13" font-weight="700" fill="#FFFFFF">reading_sessions  (multi-session / day allowed)</text>
+    <text x="14" y="46" class="mono" font-size="11.5" fill="#1C2420">PK  id • sessionDate • timestampEpochMs • rawInput</text>
+    <text x="14" y="63" class="mono" font-size="11.5" fill="#53625A">newCount • repeatedCount • partialCount • duration</text>
+    <text x="14" y="79" class="mono" font-size="11.5" fill="#53625A">isPlanned • isAdditional • chapterCanonicalIdsCsv</text>
+  </g>
+
+  <g transform="translate(1144,618)" filter="url(#cardSh)">
+    <rect width="478" height="82" rx="10" fill="#FDFBF6" stroke="#3D6E8F" stroke-width="1.4"/>
+    <rect width="478" height="26" rx="10" fill="#3D6E8F"/>
+    <rect y="16" width="478" height="10" fill="#3D6E8F"/>
+    <text x="14" y="18" class="mono" font-size="13" font-weight="700" fill="#FFFFFF">daily_consistency  (derived from sessions)</text>
+    <text x="14" y="46" class="mono" font-size="11.5" fill="#1C2420">PK  date (YYYY-MM-DD) • hasReading • sessionCount</text>
+    <text x="14" y="64" class="mono" font-size="11.5" fill="#53625A">plannedCompleted • additionalReading • partialOnly</text>
+  </g>
+
+  <!-- Group 5: Annotations & System / Audit -->
+  <rect x="36" y="646" width="1056" height="268" rx="14" fill="#F2EDE1" stroke="#D9CEB8" stroke-width="1.4"/>
+  <text x="58" y="674" class="sans" font-size="12" font-weight="700" fill="#53625A" letter-spacing="1.2">ANNOTATIONS, PREFERENCES, BACKUP METADATA &amp; AUDIT TRAIL</text>
+
+  <g transform="translate(58,694)" filter="url(#cardSh)">
+    <rect width="320" height="92" rx="10" fill="#FDFBF6" stroke="#53625A" stroke-width="1.2"/>
+    <rect width="320" height="26" rx="10" fill="#53625A"/><rect y="16" width="320" height="10" fill="#53625A"/>
+    <text x="12" y="18" class="mono" font-size="12.5" font-weight="700" fill="#FFFFFF">reading_notes</text>
+    <text x="12" y="46" class="mono" font-size="11" fill="#1C2420">PK id • noteType (CH/VERSE/PLAN)</text>
+    <text x="12" y="63" class="mono" font-size="11" fill="#53625A">FK chapterCanonicalId (SET_NULL)</text>
+    <text x="12" y="79" class="mono" font-size="11" fill="#53625A">assignmentId • sessionId • content</text>
+  </g>
+
+  <g transform="translate(402,694)" filter="url(#cardSh)">
+    <rect width="320" height="92" rx="10" fill="#FDFBF6" stroke="#53625A" stroke-width="1.2"/>
+    <rect width="320" height="26" rx="10" fill="#53625A"/><rect y="16" width="320" height="10" fill="#53625A"/>
+    <text x="12" y="18" class="mono" font-size="12.5" font-weight="700" fill="#FFFFFF">verse_bookmarks</text>
+    <text x="12" y="46" class="mono" font-size="11" fill="#1C2420">PK id • FK chapterCanonicalId</text>
+    <text x="12" y="63" class="mono" font-size="11" fill="#53625A">FK bookId • UQ (chapterId, verse)</text>
+    <text x="12" y="79" class="mono" font-size="11" fill="#53625A">highlightColor • note • snapshot</text>
+  </g>
+
+  <g transform="translate(746,694)" filter="url(#cardSh)">
+    <rect width="324" height="92" rx="10" fill="#FDFBF6" stroke="#53625A" stroke-width="1.2"/>
+    <rect width="324" height="26" rx="10" fill="#53625A"/><rect y="16" width="324" height="10" fill="#53625A"/>
+    <text x="12" y="18" class="mono" font-size="12.5" font-weight="700" fill="#FFFFFF">user_settings  (singleton)</text>
+    <text x="12" y="46" class="mono" font-size="11" fill="#1C2420">PK id = 1 • themeMode • readerMode</text>
+    <text x="12" y="63" class="mono" font-size="11" fill="#53625A">fontSizeSp • lineSpacing • weeklyGoal</text>
+    <text x="12" y="79" class="mono" font-size="11" fill="#53625A">reminder* • backupReminderDays</text>
+  </g>
+
+  <g transform="translate(58,806)" filter="url(#cardSh)">
+    <rect width="490" height="86" rx="10" fill="#FDFBF6" stroke="#53625A" stroke-width="1.2"/>
+    <rect width="490" height="26" rx="10" fill="#53625A"/><rect y="16" width="490" height="10" fill="#53625A"/>
+    <text x="12" y="18" class="mono" font-size="12.5" font-weight="700" fill="#FFFFFF">backup_metadata</text>
+    <text x="12" y="46" class="mono" font-size="11.2" fill="#1C2420">PK id • backupType (EXPORT/RESTORE) • fileName</text>
+    <text x="12" y="64" class="mono" font-size="11.2" fill="#53625A">sha256Checksum • isEncrypted • schemaVersion • recordSummary</text>
+  </g>
+
+  <g transform="translate(574,806)" filter="url(#cardSh)">
+    <rect width="496" height="86" rx="10" fill="#FDFBF6" stroke="#53625A" stroke-width="1.2"/>
+    <rect width="496" height="26" rx="10" fill="#53625A"/><rect y="16" width="496" height="10" fill="#53625A"/>
+    <text x="12" y="18" class="mono" font-size="12.5" font-weight="700" fill="#FFFFFF">audit_logs</text>
+    <text x="12" y="46" class="mono" font-size="11.2" fill="#1C2420">PK id • timestampEpochMs • action</text>
+    <text x="12" y="64" class="mono" font-size="11.2" fill="#53625A">details • previousStateJson • newStateJson</text>
+  </g>
+
+  <!-- Bottom Cross-cutting rule banner -->
+  <rect x="36" y="942" width="1608" height="66" rx="12" fill="#1E4332"/>
+  <text x="840" y="971" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#F2DFB4" letter-spacing="0.6">KEY INVARIANTS VERIFIED LIVE BY IntegrityValidator.runAudit()</text>
+  <text x="840" y="993" text-anchor="middle" class="sans" font-size="12.2" fill="#D5E4DA">66 books = 929 OT + 260 NT (1,189 ch)  •  31,102 authentic KJV verses  •  OT + NT = Total  •  Zero duplicate completions  •  Unique reading numbers per version  •  Sessions back every active day</text>
+
+  <!-- Clean cross-group FK connector lines routed strictly along empty corridors -->
+  <path d="M 578 574 L 542 574 L 542 372 L 508 372" fill="none" stroke="#7D8C84" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#fk)"/>
+  <path d="M 1144 250 L 1110 250 L 1110 135 L 542 135 L 542 355 L 508 355" fill="none" stroke="#2E6F4E" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#fk)"/>
+  <line x1="1383" y1="604" x2="1383" y2="615" stroke="#3D6E8F" stroke-width="1.8" marker-end="url(#fk)"/>
+</svg>

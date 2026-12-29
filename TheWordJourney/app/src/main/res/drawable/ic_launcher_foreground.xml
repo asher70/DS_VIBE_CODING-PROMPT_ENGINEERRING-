@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Deep forest green rounded canvas -->
+    <path
+        android:fillColor="#1E4332"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Subtle inner gold arch ring -->
+    <path
+        android:strokeColor="#B68D40"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000"
+        android:pathData="M54,18c19.88,0 36,16.12 36,36s-16.12,36 -36,36S18,73.88 18,54 34.12,18 54,18z" />
+    <!-- Stylized open Bible pages in warm cream -->
+    <path
+        android:fillColor="#FBF6EC"
+        android:pathData="M54,40c-6,-5 -15,-6 -24,-4v31c9,-2 18,-1 24,4z" />
+    <path
+        android:fillColor="#F1E9D8"
+        android:pathData="M54,40c6,-5 15,-6 24,-4v31c-9,-2 -18,-1 -24,4z" />
+    <!-- Spine and gold bookmark ribbon -->
+    <path
+        android:strokeColor="#B68D40"
+        android:strokeWidth="2.5"
+        android:pathData="M54,40v33" />
+    <path
+        android:fillColor="#B68D40"
+        android:pathData="M61,36h5v24l-2.5,-3l-2.5,3z" />
+    <!-- Subtle sunrise rays above book -->
+    <path
+        android:strokeColor="#D4AE60"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M54,26v6M43,30l3.5,4M65,30l-3.5,4" />
+</vector>

@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980">
+  <defs>
+    <style>
+      .serif { font-family: Georgia, "Times New Roman", serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+    <linearGradient id="heroGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E4332"/>
+      <stop offset="100%" stop-color="#132D21"/>
+    </linearGradient>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E4332"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B68D40"/>
+    </marker>
+    <filter id="shadow" x="-2%" y="-4%" width="104%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1E4332" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Parchment Background -->
+  <rect width="1600" height="980" fill="#F7F3EA"/>
+
+  <!-- Header Banner -->
+  <rect x="40" y="32" width="1520" height="106" rx="18" fill="url(#heroGrad)"/>
+  <line x1="72" y1="108" x2="210" y2="108" stroke="#D4AE60" stroke-width="3" stroke-linecap="round"/>
+  <text x="72" y="76" class="serif" font-size="32" font-weight="700" fill="#FBF8F1" letter-spacing="1.6">THE WORD JOURNEY</text>
+  <text x="72" y="99" class="sans" font-size="14" fill="#D5E4DA" letter-spacing="0.4">Offline-First Android Architecture  •  Kotlin  •  Jetpack Compose  •  Room SQLite  •  v1.1.0</text>
+  <rect x="1238" y="60" width="290" height="44" rx="22" fill="#D4AE60" fill-opacity="0.18" stroke="#D4AE60" stroke-width="1.2"/>
+  <text x="1383" y="87" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#F2DFB4" letter-spacing="0.8">ZERO INTERNET PERMISSION</text>
+
+  <!-- Layer 1: Presentation Layer -->
+  <rect x="40" y="166" width="1520" height="196" rx="16" fill="#FDFBF6" stroke="#D9CEB8" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="40" y="166" width="12" height="196" rx="6" fill="#1E4332"/>
+  <text x="72" y="198" class="sans" font-size="12" font-weight="700" fill="#B68D40" letter-spacing="1.4">LAYER 1  •  PRESENTATION LAYER (JETPACK COMPOSE + MATERIAL 3)</text>
+
+  <!-- Card 1.1: 5 Bottom Tabs -->
+  <rect x="72" y="216" width="520" height="122" rx="12" fill="#F4EFE2" stroke="#DCD2BC" stroke-width="1.2"/>
+  <text x="92" y="242" class="serif" font-size="17" font-weight="700" fill="#1E4332">5 Bottom Navigation Tabs</text>
+  <g transform="translate(92,256)">
+    <rect x="0" y="0" width="88" height="32" rx="8" fill="#1E4332"/><text x="44" y="21" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#FBF8F1">Home</text>
+    <rect x="96" y="0" width="88" height="32" rx="8" fill="#1E4332"/><text x="140" y="21" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#FBF8F1">Bible</text>
+    <rect x="192" y="0" width="96" height="32" rx="8" fill="#1E4332"/><text x="240" y="21" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#FBF8F1">My Plan</text>
+    <rect x="296" y="0" width="96" height="32" rx="8" fill="#1E4332"/><text x="344" y="21" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#FBF8F1">Progress</text>
+    <rect x="400" y="0" width="80" height="32" rx="8" fill="#1E4332"/><text x="440" y="21" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#FBF8F1">History</text>
+  </g>
+  <text x="92" y="316" class="sans" font-size="12" fill="#53625A">OT/NT/Bible gauges  •  KJV Verse of the Day + Listen  •  Habit Heatmap  •  Filters</text>
+
+  <!-- Card 1.2: KJV Reader -->
+  <rect x="616" y="216" width="440" height="122" rx="12" fill="#E6EFE9" stroke="#BDD2C5" stroke-width="1.2"/>
+  <text x="636" y="242" class="serif" font-size="17" font-weight="700" fill="#1E4332">KJV Reader + Offline Read Aloud</text>
+  <text x="636" y="268" class="sans" font-size="12.5" fill="#2A3E33">• Multi-chapter assignment &amp; single-chapter view</text>
+  <text x="636" y="289" class="sans" font-size="12.5" fill="#2A3E33">• ModalBottomSheet: Read Aloud, From Here, Note, Copy, Share</text>
+  <text x="636" y="310" class="sans" font-size="12.5" fill="#2A3E33">• Playback bar: Pause, Skip, 0.8×–1.5×, Highlight &amp; Auto-Scroll</text>
+
+  <!-- Card 1.3: Workflow Screens -->
+  <rect x="1080" y="216" width="452" height="122" rx="12" fill="#F5ECD7" stroke="#DFCAA0" stroke-width="1.2"/>
+  <text x="1100" y="242" class="serif" font-size="17" font-weight="700" fill="#5C4415">Workflow &amp; Utility Screens</text>
+  <text x="1100" y="268" class="sans" font-size="12.5" fill="#4B3A18">• Daily Update (parse preview: New / Re-read / Partial)</text>
+  <text x="1100" y="289" class="sans" font-size="12.5" fill="#4B3A18">• Import Plan (cutoff setter, uncertain review, version diff)</text>
+  <text x="1100" y="310" class="sans" font-size="12.5" fill="#4B3A18">• Backup &amp; Restore  •  Settings &amp; Live Integrity Audit</text>
+
+  <!-- Arrows L1 -> L2 -->
+  <line x1="332" y1="362" x2="332" y2="404" stroke="#1E4332" stroke-width="2.2" marker-end="url(#arrowGreen)"/>
+  <line x1="836" y1="362" x2="836" y2="404" stroke="#1E4332" stroke-width="2.2" marker-end="url(#arrowGreen)"/>
+  <line x1="1306" y1="362" x2="1306" y2="404" stroke="#B68D40" stroke-width="2.2" marker-end="url(#arrowGold)"/>
+
+  <!-- Layer 2: Domain & Engines -->
+  <rect x="40" y="408" width="1520" height="206" rx="16" fill="#FDFBF6" stroke="#D9CEB8" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="40" y="408" width="12" height="206" rx="6" fill="#B68D40"/>
+  <text x="72" y="440" class="sans" font-size="12" font-weight="700" fill="#B68D40" letter-spacing="1.4">LAYER 2  •  REPOSITORY &amp; OFFLINE DOMAIN ENGINES (PURE KOTLIN)</text>
+
+  <!-- WordJourneyRepository central bar -->
+  <rect x="72" y="456" width="1460" height="44" rx="10" fill="#1E4332"/>
+  <text x="802" y="483" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#FBF8F1" letter-spacing="0.4">WordJourneyRepository  —  Atomic Room Transactions  •  Reactive State Flows  •  Plan-vs-Chapter Separation</text>
+
+  <!-- 5 Engine Cards -->
+  <g transform="translate(72,516)">
+    <rect x="0" y="0" width="276" height="80" rx="10" fill="#F7F3EA" stroke="#DCD2BC" stroke-width="1.2"/>
+    <text x="14" y="24" class="sans" font-size="13" font-weight="700" fill="#1E4332">BibleReferenceParser</text>
+    <text x="14" y="44" class="sans" font-size="11.5" fill="#53625A">66 books • Ranges • Comma lists</text>
+    <text x="14" y="61" class="sans" font-size="11.5" fill="#53625A">Partial verses • Typo &amp; gap safety</text>
+
+    <rect x="296" y="0" width="276" height="80" rx="10" fill="#F7F3EA" stroke="#DCD2BC" stroke-width="1.2"/>
+    <text x="310" y="24" class="sans" font-size="13" font-weight="700" fill="#1E4332">Document &amp; Plan Importer</text>
+    <text x="310" y="44" class="sans" font-size="11.5" fill="#53625A">.docx • .doc (OLE2) • .pdf • .txt</text>
+    <text x="310" y="61" class="sans" font-size="11.5" fill="#53625A">Checkboxes • Diff • Version history</text>
+
+    <rect x="592" y="0" width="276" height="80" rx="10" fill="#F7F3EA" stroke="#DCD2BC" stroke-width="1.2"/>
+    <text x="606" y="24" class="sans" font-size="13" font-weight="700" fill="#1E4332">BackupEngine (Local ZIP)</text>
+    <text x="606" y="44" class="sans" font-size="11.5" fill="#53625A">Versioned JSON • SHA-256 hash</text>
+    <text x="606" y="61" class="sans" font-size="11.5" fill="#53625A">Optional PBKDF2 + AES-256-GCM</text>
+
+    <rect x="888" y="0" width="276" height="80" rx="10" fill="#F7F3EA" stroke="#DCD2BC" stroke-width="1.2"/>
+    <text x="902" y="24" class="sans" font-size="13" font-weight="700" fill="#1E4332">Consistency &amp; Integrity</text>
+    <text x="902" y="44" class="sans" font-size="11.5" fill="#53625A">Streaks • Flexible 3–7d goals</text>
+    <text x="902" y="61" class="sans" font-size="11.5" fill="#53625A">Pace ETAs • 8-point DB audit</text>
+
+    <rect x="1184" y="0" width="276" height="80" rx="10" fill="#E6EFE9" stroke="#BDD2C5" stroke-width="1.2"/>
+    <text x="1198" y="24" class="sans" font-size="13" font-weight="700" fill="#1E4332">KjvTtsController</text>
+    <text x="1198" y="44" class="sans" font-size="11.5" fill="#2A3E33">Offline voice filter • Single / Seq</text>
+    <text x="1198" y="61" class="sans" font-size="11.5" fill="#2A3E33">KEY_FEATURE_NETWORK=false</text>
+  </g>
+
+  <!-- Arrows L2 -> L3 -->
+  <line x1="360" y1="614" x2="360" y2="656" stroke="#1E4332" stroke-width="2.2" marker-end="url(#arrowGreen)"/>
+  <line x1="760" y1="614" x2="760" y2="656" stroke="#1E4332" stroke-width="2.2" marker-end="url(#arrowGreen)"/>
+  <line x1="1060" y1="614" x2="1060" y2="656" stroke="#B68D40" stroke-width="2.2" marker-end="url(#arrowGold)"/>
+  <line x1="1380" y1="614" x2="1380" y2="656" stroke="#1E4332" stroke-width="2.2" marker-end="url(#arrowGreen)"/>
+
+  <!-- Layer 3: Local Storage & OS -->
+  <rect x="40" y="660" width="1520" height="168" rx="16" fill="#FDFBF6" stroke="#D9CEB8" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="40" y="660" width="12" height="168" rx="6" fill="#3D6E8F"/>
+  <text x="72" y="692" class="sans" font-size="12" font-weight="700" fill="#3D6E8F" letter-spacing="1.4">LAYER 3  •  LOCAL DEVICE STORAGE &amp; ON-DEVICE ANDROID SERVICES</text>
+
+  <g transform="translate(72,710)">
+    <rect x="0" y="0" width="492" height="96" rx="12" fill="#E9F0F4" stroke="#B8CCD8" stroke-width="1.2"/>
+    <text x="18" y="28" class="serif" font-size="16" font-weight="700" fill="#20445C">Room SQLite  (word_journey.db)</text>
+    <text x="18" y="51" class="sans" font-size="12" fill="#355163">16 normalized tables • Foreign keys ON • No destructive fallback</text>
+    <text x="18" y="72" class="sans" font-size="12" font-weight="600" fill="#1E4332">Pre-packaged KJV seed: 6.08 MB • 66 books • 1,189 ch • 31,102 verses</text>
+
+    <rect x="514" y="0" width="212" height="96" rx="12" fill="#F4EFE2" stroke="#DCD2BC" stroke-width="1.2"/>
+    <text x="530" y="28" class="serif" font-size="15.5" font-weight="700" fill="#1E4332">DataStore</text>
+    <text x="530" y="52" class="sans" font-size="11.5" fill="#53625A">Active plan ID &amp;</text>
+    <text x="530" y="69" class="sans" font-size="11.5" fill="#53625A">local preferences</text>
+
+    <rect x="746" y="0" width="224" height="96" rx="12" fill="#F4EFE2" stroke="#DCD2BC" stroke-width="1.2"/>
+    <text x="762" y="28" class="serif" font-size="15.5" font-weight="700" fill="#1E4332">WorkManager</text>
+    <text x="762" y="52" class="sans" font-size="11.5" fill="#53625A">Offline daily reading</text>
+    <text x="762" y="69" class="sans" font-size="11.5" fill="#53625A">&amp; backup reminders</text>
+
+    <rect x="990" y="0" width="230" height="96" rx="12" fill="#F5ECD7" stroke="#DFCAA0" stroke-width="1.2"/>
+    <text x="1006" y="28" class="serif" font-size="15.5" font-weight="700" fill="#5C4415">Android SAF</text>
+    <text x="1006" y="52" class="sans" font-size="11.5" fill="#4B3A18">User-selected .docx/.doc</text>
+    <text x="1006" y="69" class="sans" font-size="11.5" fill="#4B3A18">.pdf/.txt/.zip I/O only</text>
+
+    <rect x="1240" y="0" width="220" height="96" rx="12" fill="#E6EFE9" stroke="#BDD2C5" stroke-width="1.2"/>
+    <text x="1256" y="28" class="serif" font-size="15.5" font-weight="700" fill="#1E4332">Android TTS</text>
+    <text x="1256" y="52" class="sans" font-size="11.5" fill="#2A3E33">On-device speech engine</text>
+    <text x="1256" y="69" class="sans" font-size="11.5" fill="#2A3E33">(offline English voice)</text>
+  </g>
+
+  <!-- Forbidden / Offline Privacy Boundary -->
+  <rect x="40" y="858" width="1520" height="84" rx="14" fill="#FBF1F0" stroke="#B84A47" stroke-width="1.8" stroke-dasharray="10 6"/>
+  <text x="800" y="891" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#943532" letter-spacing="1.0">STRICT OFFLINE &amp; PRIVACY BOUNDARY  —  EXCLUDED BY DESIGN</text>
+  <text x="800" y="918" text-anchor="middle" class="sans" font-size="13" fill="#6F2B29">✕  No INTERNET Permission      ✕  No Firebase / Supabase / Cloud DB      ✕  No External Bible APIs      ✕  No Analytics / Crash Telemetry      ✕  No Ads      ✕  allowBackup="false"</text>
+</svg>

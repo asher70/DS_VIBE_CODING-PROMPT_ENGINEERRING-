@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="940" viewBox="0 0 1600 940">
+  <defs>
+    <style>
+      .serif { font-family: Georgia, "Times New Roman", serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E4332"/>
+      <stop offset="100%" stop-color="#132D21"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E4332"/>
+    </marker>
+    <marker id="arrGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B68D40"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="940" fill="#F7F3EA"/>
+
+  <!-- Header -->
+  <rect x="40" y="32" width="1520" height="98" rx="18" fill="url(#hdr)"/>
+  <text x="72" y="74" class="serif" font-size="30" font-weight="700" fill="#FBF8F1" letter-spacing="1.0">Data Portability &amp; New-Phone Recovery Flows</text>
+  <text x="72" y="102" class="sans" font-size="14" fill="#D5E4DA">Your reading position never depends on a single Android phone or database — Scenarios A, B, C, and D</text>
+
+  <!-- Scenario A -->
+  <rect x="40" y="160" width="1520" height="162" rx="16" fill="#FDFBF6" stroke="#DCD2BC" stroke-width="1.5"/>
+  <rect x="64" y="182" width="168" height="32" rx="16" fill="#1E4332"/>
+  <text x="148" y="203" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#FBF8F1" letter-spacing="0.8">SCENARIO A</text>
+  <text x="248" y="203" class="serif" font-size="20" font-weight="700" fill="#1E4332">First Installation From Reading-Plan Document</text>
+
+  <g transform="translate(64,230)">
+    <rect x="0" y="0" width="270" height="68" rx="10" fill="#F5ECD7" stroke="#DFCAA0"/>
+    <text x="135" y="28" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#5C4415">Original Plan Document</text>
+    <text x="135" y="48" text-anchor="middle" class="sans" font-size="11.5" fill="#4B3A18">Readings 1–6 done • 7 pending</text>
+    <line x1="274" y1="34" x2="328" y2="34" stroke="#1E4332" stroke-width="2.2" marker-end="url(#arr)"/>
+
+    <rect x="334" y="0" width="320" height="68" rx="10" fill="#E6EFE9" stroke="#BDD2C5"/>
+    <text x="494" y="28" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#1E4332">DocumentExtractor + Importer</text>
+    <text x="494" y="48" text-anchor="middle" class="sans" font-size="11.5" fill="#2A3E33">.docx / .doc / .pdf / .txt  •  No auto-guessing</text>
+    <line x1="658" y1="34" x2="712" y2="34" stroke="#1E4332" stroke-width="2.2" marker-end="url(#arr)"/>
+
+    <rect x="718" y="0" width="316" height="68" rx="10" fill="#F4EFE2" stroke="#DCD2BC"/>
+    <text x="876" y="28" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#1E4332">Preview &amp; User Confirmation</text>
+    <text x="876" y="48" text-anchor="middle" class="sans" font-size="11.5" fill="#53625A">Review uncertain items or set cutoff #</text>
+    <line x1="1038" y1="34" x2="1092" y2="34" stroke="#1E4332" stroke-width="2.2" marker-end="url(#arr)"/>
+
+    <rect x="1098" y="0" width="374" height="68" rx="10" fill="#1E4332"/>
+    <text x="1285" y="28" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#FBF8F1">Room DB Initialized Atomically</text>
+    <text x="1285" y="48" text-anchor="middle" class="sans" font-size="11.5" fill="#D5E4DA">1–6 Completed  •  Reading 7 Next  •  Gaps untouched</text>
+  </g>
+
+  <!-- Scenario B -->
+  <rect x="40" y="346" width="1520" height="162" rx="16" fill="#FDFBF6" stroke="#DCD2BC" stroke-width="1.5"/>
+  <rect x="64" y="368" width="168" height="32" rx="16" fill="#B68D40"/>
+  <text x="148" y="389" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#1F180A" letter-spacing="0.8">SCENARIO B</text>
+  <text x="248" y="389" class="serif" font-size="20" font-weight="700" fill="#1E4332">New Phone Recovery (No Old Device Database Needed)</text>
+
+  <g transform="translate(64,416)">
+    <rect x="0" y="0" width="270" height="68" rx="10" fill="#FBF1F0" stroke="#DFB5B3"/>
+    <text x="135" y="28" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#943532">Old Phone Lost / Reset</text>
+    <text x="135" y="48" text-anchor="middle" class="sans" font-size="11.5" fill="#6F2B29">Local DB no longer available</text>
+    <line x1="274" y1="34" x2="328" y2="34" stroke="#B68D40" stroke-width="2.2" marker-end="url(#arrGold)"/>
+
+    <rect x="334" y="0" width="320" height="68" rx="10" fill="#F5ECD7" stroke="#DFCAA0"/>
+    <text x="494" y="28" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#5C4415">Fresh Install + Updated Word Doc</text>
+    <text x="494" y="48" text-anchor="middle" class="sans" font-size="11.5" fill="#4B3A18">Contains completed marks through Reading 15</text>
+    <line x1="658" y1="34" x2="712" y2="34" stroke="#B68D40" stroke-width="2.2" marker-end="url(#arrGold)"/>
+
+    <rect x="718" y="0" width="316" height="68" rx="10" fill="#E6EFE9" stroke="#BDD2C5"/>
+    <text x="876" y="28" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#1E4332">Deterministic Reconstruction</text>
+    <text x="876" y="48" text-anchor="middle" class="sans" font-size="11.5" fill="#2A3E33">Rebuilds canonical chapters &amp; schedule</text>
+    <line x1="1038" y1="34" x2="1092" y2="34" stroke="#B68D40" stroke-width="2.2" marker-end="url(#arrGold)"/>
+
+    <rect x="1098" y="0" width="374" height="68" rx="10" fill="#2E6F4E"/>
+    <text x="1285" y="28" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#FBF8F1">Continues at Reading 16</text>
+    <text x="1285" y="48" text-anchor="middle" class="sans" font-size="11.5" fill="#E2F0E8">Never reverts to 7  •  Exact OT/NT/Bible %</text>
+  </g>
+
+  <!-- Scenario C -->
+  <rect x="40" y="532" width="1520" height="176" rx="16" fill="#FDFBF6" stroke="#DCD2BC" stroke-width="1.5"/>
+  <rect x="64" y="554" width="168" height="32" rx="16" fill="#3D6E8F"/>
+  <text x="148" y="575" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#FFFFFF" letter-spacing="0.8">SCENARIO C</text>
+  <text x="248" y="575" class="serif" font-size="20" font-weight="700" fill="#1E4332">Complete Local Backup &amp; Encrypted Restore (.zip)</text>
+
+  <g transform="translate(64,602)">
+    <rect x="0" y="0" width="300" height="80" rx="10" fill="#E9F0F4" stroke="#B8CCD8"/>
+    <text x="150" y="25" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#20445C">Export via Android SAF</text>
+    <text x="150" y="44" text-anchor="middle" class="sans" font-size="11.2" fill="#355163">Plans • Versions • Chapters • Partials</text>
+    <text x="150" y="61" text-anchor="middle" class="sans" font-size="11.2" fill="#355163">Sessions • Notes • Bookmarks • Settings</text>
+    <line x1="304" y1="40" x2="358" y2="40" stroke="#1E4332" stroke-width="2.2" marker-end="url(#arr)"/>
+
+    <rect x="364" y="0" width="340" height="80" rx="10" fill="#F5ECD7" stroke="#DFCAA0"/>
+    <text x="534" y="25" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#5C4415">Versioned ZIP Archive</text>
+    <text x="534" y="44" text-anchor="middle" class="sans" font-size="11.2" fill="#4B3A18">manifest.json  (SHA-256 + schema v1)</text>
+    <text x="534" y="61" text-anchor="middle" class="sans" font-size="11.2" fill="#4B3A18">payload.json  OR  AES-256-GCM payload.enc</text>
+    <line x1="708" y1="40" x2="762" y2="40" stroke="#1E4332" stroke-width="2.2" marker-end="url(#arr)"/>
+
+    <rect x="768" y="0" width="330" height="80" rx="10" fill="#E6EFE9" stroke="#BDD2C5"/>
+    <text x="933" y="25" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#1E4332">Pre-Restore Verification</text>
+    <text x="933" y="44" text-anchor="middle" class="sans" font-size="11.2" fill="#2A3E33">PBKDF2 (120k iter) unlock if encrypted</text>
+    <text x="933" y="61" text-anchor="middle" class="sans" font-size="11.2" fill="#2A3E33">Checksum • Version • Duplicate preview</text>
+    <line x1="1102" y1="40" x2="1156" y2="40" stroke="#1E4332" stroke-width="2.2" marker-end="url(#arr)"/>
+
+    <rect x="1162" y="0" width="310" height="80" rx="10" fill="#3D6E8F"/>
+    <text x="1317" y="25" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#FFFFFF">Transactional Restore</text>
+    <text x="1317" y="44" text-anchor="middle" class="sans" font-size="11.2" fill="#E2EEF5">Clean Replace OR Safe Merge</text>
+    <text x="1317" y="61" text-anchor="middle" class="sans" font-size="11.2" fill="#E2EEF5">Zero duplicates  •  Audit log written</text>
+  </g>
+
+  <!-- Scenario D -->
+  <rect x="40" y="732" width="1520" height="172" rx="16" fill="#FDFBF6" stroke="#DCD2BC" stroke-width="1.5"/>
+  <rect x="64" y="754" width="168" height="32" rx="16" fill="#2E6F4E"/>
+  <text x="148" y="775" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#FFFFFF" letter-spacing="0.8">SCENARIO D</text>
+  <text x="248" y="775" class="serif" font-size="20" font-weight="700" fill="#1E4332">Importing an Updated Word Document Into an Existing Plan</text>
+
+  <g transform="translate(64,802)">
+    <rect x="0" y="0" width="300" height="76" rx="10" fill="#F4EFE2" stroke="#DCD2BC"/>
+    <text x="150" y="26" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#1E4332">Existing Plan v1 (In App)</text>
+    <text x="150" y="46" text-anchor="middle" class="sans" font-size="11.5" fill="#53625A">Readings 1–7 + notes + extra chapters</text>
+    <text x="150" y="62" text-anchor="middle" class="sans" font-size="11" fill="#7A867F">e.g. Isaiah 53 outside schedule</text>
+    <line x1="304" y1="38" x2="358" y2="38" stroke="#1E4332" stroke-width="2.2" marker-end="url(#arr)"/>
+
+    <rect x="364" y="0" width="340" height="76" rx="10" fill="#F5ECD7" stroke="#DFCAA0"/>
+    <text x="534" y="26" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#5C4415">Version Diff Engine</text>
+    <text x="534" y="46" text-anchor="middle" class="sans" font-size="11.5" fill="#4B3A18">Newly done (8–15) • Already done (1–7)</text>
+    <text x="534" y="62" text-anchor="middle" class="sans" font-size="11" fill="#4B3A18">Newly added • Conflicts flagged for review</text>
+    <line x1="708" y1="38" x2="762" y2="38" stroke="#1E4332" stroke-width="2.2" marker-end="url(#arr)"/>
+
+    <rect x="768" y="0" width="330" height="76" rx="10" fill="#E6EFE9" stroke="#BDD2C5"/>
+    <text x="933" y="26" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#1E4332">Non-Destructive Update</text>
+    <text x="933" y="46" text-anchor="middle" class="sans" font-size="11.5" fill="#2A3E33">@Update plan (no CASCADE wipe!)</text>
+    <text x="933" y="62" text-anchor="middle" class="sans" font-size="11" fill="#2A3E33">Adds Plan v2 • Re-links old notes</text>
+    <line x1="1102" y1="38" x2="1156" y2="38" stroke="#1E4332" stroke-width="2.2" marker-end="url(#arr)"/>
+
+    <rect x="1162" y="0" width="310" height="76" rx="10" fill="#1E4332"/>
+    <text x="1317" y="26" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#FBF8F1">Version History &amp; Rollback</text>
+    <text x="1317" y="46" text-anchor="middle" class="sans" font-size="11.5" fill="#D5E4DA">v1 &amp; v2 both kept • Switch anytime</text>
+    <text x="1317" y="62" text-anchor="middle" class="sans" font-size="11" fill="#D5E4DA">Extra chapters &amp; dates preserved</text>
+  </g>
+</svg>
